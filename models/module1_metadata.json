@@ -1,0 +1,78 @@
+{
+  "best_yield_full_model": "LightGBM",
+  "best_yield_lowtech_model": "LightGBM",
+  "best_subclinical_model": "LogisticRegression",
+  "yield_features_full": [
+    "dim",
+    "ln_dim",
+    "dim_sq",
+    "parity",
+    "month_sin",
+    "month_cos",
+    "fat_pct",
+    "protein_pct",
+    "fat_to_protein_ratio",
+    "scs",
+    "subclinical_mastitis_flag",
+    "is_controlled_herd"
+  ],
+  "yield_features_lowtech": [
+    "dim",
+    "ln_dim",
+    "dim_sq",
+    "parity",
+    "month_sin",
+    "month_cos",
+    "scs",
+    "subclinical_mastitis_flag",
+    "is_controlled_herd"
+  ],
+  "subclinical_features": [
+    "dim",
+    "ln_dim",
+    "dim_sq",
+    "parity",
+    "month_sin",
+    "month_cos",
+    "is_controlled_herd"
+  ],
+  "default_fat_pct": 2.98,
+  "default_protein_pct": 2.9,
+  "healthy_scc_baseline": 100000.0,
+  "elevated_scc_benchmark": 400000.0,
+  "estimated_scc_loss_kg_per_day": 0.9452,
+  "hygiene_dividend_kg_per_day": 0.6379,
+  "metrics": {
+    "yield_full_best_cv": {
+      "rmse": 8.5673,
+      "rmse_std": 0.1393,
+      "mae": 6.6975,
+      "r2": 0.2729
+    },
+    "yield_lowtech_best_cv": {
+      "rmse": 8.7679,
+      "rmse_std": 0.1117,
+      "mae": 6.874,
+      "r2": 0.2385
+    },
+    "subclinical_best_cv": {
+      "roc_auc": 0.6497,
+      "pr_auc": 0.5203,
+      "f1": 0.5355,
+      "recall": 0.567,
+      "precision": 0.5072
+    },
+    "hygiene_and_scc_impact": {
+      "estimated_scc_loss_kg_per_day": 0.9452,
+      "estimated_scc_loss_kzt_per_day": 264.66,
+      "raw_observed_scc_gap_kg_per_day": 2.356,
+      "hygiene_dividend_kg_per_day": 0.6379,
+      "hygiene_dividend_kzt_per_day": 178.62,
+      "regular_scc_gt_200k_rate": 0.4015,
+      "controlled_scc_gt_200k_rate": 0.2549,
+      "hygiene_prevalence_reduction_pp": 14.66,
+      "cross_herd_subclinical_holdout_roc_auc": 0.6216,
+      "cross_herd_subclinical_holdout_pr_auc": 0.3372
+    }
+  }
+}

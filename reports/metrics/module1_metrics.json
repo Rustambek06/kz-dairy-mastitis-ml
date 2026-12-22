@@ -1,0 +1,171 @@
+{
+  "validation_scheme": "GroupKFold(n_splits=5, group_col='cow_id')",
+  "dataset_counts": {
+    "total_clean_rows": 20255,
+    "total_unique_cows": 2862,
+    "yield_rows_regular": 17866,
+    "yield_unique_cows": 2478,
+    "controlled_rows_10pt": 2389,
+    "controlled_unique_cows": 384
+  },
+  "task1a_yield_full_cv": {
+    "Ridge": {
+      "rmse": 8.9178,
+      "rmse_std": 0.1351,
+      "mae": 7.0276,
+      "r2": 0.2122
+    },
+    "RandomForest": {
+      "rmse": 8.6119,
+      "rmse_std": 0.1674,
+      "mae": 6.7404,
+      "r2": 0.2654
+    },
+    "XGBoost": {
+      "rmse": 8.6032,
+      "rmse_std": 0.1456,
+      "mae": 6.7376,
+      "r2": 0.2668
+    },
+    "LightGBM": {
+      "rmse": 8.5673,
+      "rmse_std": 0.1393,
+      "mae": 6.6975,
+      "r2": 0.2729
+    }
+  },
+  "task1a_yield_lowtech_cv": {
+    "Ridge": {
+      "rmse": 9.0541,
+      "rmse_std": 0.1291,
+      "mae": 7.1521,
+      "r2": 0.188
+    },
+    "RandomForest": {
+      "rmse": 8.8067,
+      "rmse_std": 0.13,
+      "mae": 6.9066,
+      "r2": 0.2317
+    },
+    "XGBoost": {
+      "rmse": 8.8034,
+      "rmse_std": 0.0992,
+      "mae": 6.904,
+      "r2": 0.2323
+    },
+    "LightGBM": {
+      "rmse": 8.7679,
+      "rmse_std": 0.1117,
+      "mae": 6.874,
+      "r2": 0.2385
+    }
+  },
+  "task1a_yield_raw_ablation_cv": {
+    "Ridge": {
+      "rmse": 9.1253,
+      "rmse_std": 0.1408,
+      "mae": 7.1895,
+      "r2": 0.1752
+    },
+    "RandomForest": {
+      "rmse": 8.62,
+      "rmse_std": 0.1688,
+      "mae": 6.7482,
+      "r2": 0.264
+    },
+    "XGBoost": {
+      "rmse": 8.5962,
+      "rmse_std": 0.1396,
+      "mae": 6.7268,
+      "r2": 0.268
+    },
+    "LightGBM": {
+      "rmse": 8.575,
+      "rmse_std": 0.1377,
+      "mae": 6.7078,
+      "r2": 0.2716
+    }
+  },
+  "task1a_yield_cross_herd_gkf": {
+    "Ridge": {
+      "rmse": 9.3,
+      "rmse_std": 0.6182,
+      "mae": 7.3671,
+      "r2": 0.1433
+    },
+    "RandomForest": {
+      "rmse": 9.0953,
+      "rmse_std": 0.5739,
+      "mae": 7.1568,
+      "r2": 0.1806
+    },
+    "XGBoost": {
+      "rmse": 9.142,
+      "rmse_std": 0.5823,
+      "mae": 7.1934,
+      "r2": 0.1721
+    },
+    "LightGBM": {
+      "rmse": 9.0891,
+      "rmse_std": 0.5714,
+      "mae": 7.1484,
+      "r2": 0.1817
+    }
+  },
+  "task1b_subclinical_cv": {
+    "LogisticRegression": {
+      "roc_auc": 0.6497,
+      "pr_auc": 0.5203,
+      "f1": 0.5355,
+      "recall": 0.567,
+      "precision": 0.5072
+    },
+    "RandomForest": {
+      "roc_auc": 0.6399,
+      "pr_auc": 0.5036,
+      "f1": 0.5452,
+      "recall": 0.6156,
+      "precision": 0.4892
+    },
+    "XGBoost": {
+      "roc_auc": 0.6455,
+      "pr_auc": 0.5108,
+      "f1": 0.5481,
+      "recall": 0.6157,
+      "precision": 0.4938
+    },
+    "LightGBM": {
+      "roc_auc": 0.6416,
+      "pr_auc": 0.505,
+      "f1": 0.5434,
+      "recall": 0.6106,
+      "precision": 0.4895
+    }
+  },
+  "hygiene_and_scc_impact": {
+    "estimated_scc_loss_kg_per_day": 0.9452,
+    "estimated_scc_loss_kzt_per_day": 264.66,
+    "raw_observed_scc_gap_kg_per_day": 2.356,
+    "hygiene_dividend_kg_per_day": 0.6379,
+    "hygiene_dividend_kzt_per_day": 178.62,
+    "regular_scc_gt_200k_rate": 0.4015,
+    "controlled_scc_gt_200k_rate": 0.2549,
+    "hygiene_prevalence_reduction_pp": 14.66,
+    "cross_herd_subclinical_holdout_roc_auc": 0.6216,
+    "cross_herd_subclinical_holdout_pr_auc": 0.3372
+  },
+  "shap_mean_abs_kg_full": {
+    "dim": 2.5691,
+    "ln_dim": 0.7365,
+    "dim_sq": 0.0058,
+    "parity": 1.9055,
+    "month_sin": 0.6478,
+    "month_cos": 0.2855,
+    "fat_pct": 0.8424,
+    "protein_pct": 0.8624,
+    "fat_to_protein_ratio": 0.2444,
+    "scs": 1.0908,
+    "subclinical_mastitis_flag": 0.0545,
+    "is_controlled_herd": 0.0
+  }
+}
