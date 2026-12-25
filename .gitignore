@@ -47,9 +47,13 @@ ENV/
 .coverage
 htmlcov/
 
-# Environment variables & logs
+# Environment variables, tracking & logs
 .env
 .env.*
+mlruns/
+mlartifacts/
+mlflow.db
+mlflow.db-*
 *.log
 *.tmp
 *.bak

@@ -1,0 +1,9 @@
+tier,model,n_features,accuracy,f1,recall,precision,roc_auc,pr_auc
+tier_1_full_iot,LogisticRegression,16,0.9973,0.9919,0.9892,0.9946,0.9905,0.9899
+tier_1_full_iot,RandomForest,16,0.9973,0.9919,0.9892,0.9946,0.9907,0.991
+tier_2_home_farm,LogisticRegression,7,0.9955,0.9864,0.9838,0.9891,0.9944,0.986
+tier_2_home_farm,RandomForest,7,0.9964,0.9891,0.9838,0.9945,0.9925,0.9915
+tier_3_pre_symptom,LogisticRegression,5,0.99,0.9699,0.9568,0.9833,0.9937,0.9637
+tier_3_pre_symptom,RandomForest,5,0.9945,0.9838,0.9838,0.9838,0.991,0.9812
+tier_iot_only,LogisticRegression,13,0.9964,0.9891,0.9838,0.9945,0.9928,0.9907
+tier_iot_only,RandomForest,13,0.9973,0.9919,0.9892,0.9946,0.9902,0.991
