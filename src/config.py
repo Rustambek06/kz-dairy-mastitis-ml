@@ -23,15 +23,23 @@ TRIAGE_YELLOW_THRESHOLD = 0.25
 TRIAGE_RED_THRESHOLD = 0.60
 
 # Kazakhstan Economic Parameters (Configurable & Transparent)
-MILK_PRICE_KZT_PER_KG = 280.0           # Average KZ farm-gate raw milk price (KZT/kg)
+MILK_PRICE_KZT_PER_KG = 280.0           # Wholesale farm-gate raw milk price (KZT/kg)
+MILK_PRICE_HOME_RETAIL_KZT = 500.0      # Direct home-farm retail milk price in South KZ (KZT/L)
 CMT_TEST_COST_KZT = 500.0               # California Mastitis Test strip + manual check
-VET_TREATMENT_AND_LOSS_KZT = 45_000.0   # Missed clinical mastitis (discarded milk + vet/meds)
+VET_TREATMENT_AND_LOSS_KZT = 45_000.0   # Conservative wholesale acute mastitis loss (KZT)
+MISSED_MASTITIS_ACUTE_KZT = 100_000.0   # Home-farm acute mastitis loss at 500 KZT/L + vet/meds
+BLIND_QUARTER_LOSS_FRACTION = 0.30      # Permanent ~30% yield drop when 1 of 4 quarters is lost
 UNCOOLED_HEAT_DROP_MIN = 0.025          # 2.5% single-day milk drop (small uncooled barn)
 UNCOOLED_HEAT_DROP_MAX = 0.039          # 3.9% single-day milk drop (small uncooled barn)
 COOLED_HEAT_DROP = 0.010                # 1.0% single-day milk drop (industrial cooled barn)
 
 # Kazakhstan Dairy Regions (Open-Meteo 2020-2025)
 KZ_REGIONS = {
+    "karnak": {
+        "label": "Karnak Village, Turkistan (Case Study)",
+        "lat": 43.4694,
+        "lon": 68.3833,
+    },
     "shymkent": {
         "label": "Shymkent / Turkistan (South KZ)",
         "lat": 42.3417,

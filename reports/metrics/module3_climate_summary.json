@@ -1,8 +1,30 @@
 {
   "period": "2020-01-01 to 2025-12-31",
-  "reference_holstein_yield_kg_per_day": 35.0,
-  "milk_price_kzt_per_kg": 280.0,
+  "reference_holstein_yield_kg_per_day": 32.0,
+  "milk_price_wholesale_kzt_per_kg": 280.0,
+  "milk_price_home_retail_kzt_per_l": 500.0,
   "regions": {
+    "karnak": {
+      "region_label": "Karnak Village, Turkistan (Case Study)",
+      "annual_days_peak_thi_ge_68": 154.0,
+      "annual_days_peak_thi_ge_72": 114.33,
+      "annual_days_mean_thi_ge_68": 103.0,
+      "annual_days_mean_thi_ge_72": 58.83,
+      "summer_mean_thi": 72.49,
+      "summer_peak_thi": 76.89,
+      "summer_max_temp_c": 34.21,
+      "summer_hours_per_day_thi_ge_68": 19.91,
+      "summer_hours_per_day_thi_ge_72": 13.48,
+      "uncooled_annual_milk_loss_kg_range": [
+        123.2,
+        192.2
+      ],
+      "uncooled_annual_loss_kzt_wholesale": 44155.0,
+      "uncooled_annual_loss_kzt_retail": 78848.0,
+      "cooled_annual_milk_loss_kg": 49.3,
+      "cooled_annual_loss_kzt_retail": 24640.0,
+      "cooling_annual_savings_kzt_retail": 54208.0
+    },
     "shymkent": {
       "region_label": "Shymkent / Turkistan (South KZ)",
       "annual_days_peak_thi_ge_68": 156.17,
@@ -15,13 +37,14 @@
       "summer_hours_per_day_thi_ge_68": 17.48,
       "summer_hours_per_day_thi_ge_72": 11.59,
       "uncooled_annual_milk_loss_kg_range": [
-        136.6,
-        213.2
+        124.9,
+        194.9
       ],
-      "uncooled_annual_loss_kzt_mid": 48974.0,
-      "cooled_annual_milk_loss_kg": 54.7,
-      "cooled_annual_loss_kzt": 15304.0,
-      "cooling_annual_savings_kzt": 33670.0
+      "uncooled_annual_loss_kzt_wholesale": 44776.0,
+      "uncooled_annual_loss_kzt_retail": 79957.0,
+      "cooled_annual_milk_loss_kg": 50.0,
+      "cooled_annual_loss_kzt_retail": 24987.0,
+      "cooling_annual_savings_kzt_retail": 54971.0
     },
     "almaty": {
       "region_label": "Almaty Oblast (Southeast KZ)",
@@ -35,13 +58,14 @@
       "summer_hours_per_day_thi_ge_68": 14.31,
       "summer_hours_per_day_thi_ge_72": 7.63,
       "uncooled_annual_milk_loss_kg_range": [
-        106.6,
-        166.3
+        97.5,
+        152.0
       ],
-      "uncooled_annual_loss_kzt_mid": 38207.0,
-      "cooled_annual_milk_loss_kg": 42.6,
-      "cooled_annual_loss_kzt": 11940.0,
-      "cooling_annual_savings_kzt": 26267.0
+      "uncooled_annual_loss_kzt_wholesale": 34932.0,
+      "uncooled_annual_loss_kzt_retail": 62379.0,
+      "cooled_annual_milk_loss_kg": 39.0,
+      "cooled_annual_loss_kzt_retail": 19493.0,
+      "cooling_annual_savings_kzt_retail": 42885.0
     },
     "kostanay": {
       "region_label": "Kostanay (North KZ)",
@@ -55,13 +79,14 @@
       "summer_hours_per_day_thi_ge_68": 8.76,
       "summer_hours_per_day_thi_ge_72": 4.31,
       "uncooled_annual_milk_loss_kg_range": [
-        73.4,
-        114.4
+        67.1,
+        104.6
       ],
-      "uncooled_annual_loss_kzt_mid": 26290.0,
-      "cooled_annual_milk_loss_kg": 29.3,
-      "cooled_annual_loss_kzt": 8216.0,
-      "cooling_annual_savings_kzt": 18074.0
+      "uncooled_annual_loss_kzt_wholesale": 24037.0,
+      "uncooled_annual_loss_kzt_retail": 42923.0,
+      "cooled_annual_milk_loss_kg": 26.8,
+      "cooled_annual_loss_kzt_retail": 13413.0,
+      "cooling_annual_savings_kzt_retail": 29509.0
     }
   }
 }
