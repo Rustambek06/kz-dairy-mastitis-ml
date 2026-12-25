@@ -1,0 +1,107 @@
+{
+  "validation_scheme": "GroupKFold(n_splits=5, group_col='cow_id')",
+  "dataset_rows": 6600,
+  "unique_cows": 1100,
+  "scale_pos_weight": 4.9459,
+  "best_homefarm_model": "RandomForest",
+  "best_presymptom_model": "XGBoost",
+  "best_model_by_tier": {
+    "tier_1_full_iot": "XGBoost",
+    "tier_2_home_farm": "RandomForest",
+    "tier_3_pre_symptom": "XGBoost",
+    "tier_iot_only": "XGBoost"
+  },
+  "features": {
+    "tier_2_home_farm": [
+      "is_holstein",
+      "months_since_calving",
+      "previous_mastitis",
+      "temp_deviation",
+      "early_postpartum_risk",
+      "udder_hardness",
+      "pain_swelling"
+    ],
+    "tier_3_pre_symptom": [
+      "is_holstein",
+      "months_since_calving",
+      "previous_mastitis",
+      "temp_deviation",
+      "early_postpartum_risk"
+    ],
+    "tier_1_full_iot": [
+      "is_holstein",
+      "months_since_calving",
+      "previous_mastitis",
+      "temp_deviation",
+      "early_postpartum_risk",
+      "udder_hardness",
+      "pain_swelling",
+      "iufl",
+      "eufl",
+      "iufr",
+      "eufr",
+      "iurl",
+      "eurl",
+      "iurr",
+      "eurr",
+      "udder_asymmetry"
+    ],
+    "tier_iot_only": [
+      "is_holstein",
+      "months_since_calving",
+      "previous_mastitis",
+      "early_postpartum_risk",
+      "iufl",
+      "eufl",
+      "iufr",
+      "eufr",
+      "iurl",
+      "eurl",
+      "iurr",
+      "eurr",
+      "udder_asymmetry"
+    ]
+  },
+  "calibration": {
+    "tier_2_home_farm": {
+      "brier_raw": 0.00338,
+      "brier_calibrated": 0.00387,
+      "pr_auc_calibrated": 0.9925
+    },
+    "tier_3_pre_symptom": {
+      "brier_raw": 0.00583,
+      "brier_calibrated": 0.00588,
+      "pr_auc_calibrated": 0.9798
+    }
+  },
+  "cost_optimization": {
+    "cmt_cost_kzt": 500.0,
+    "missed_acute_retail_kzt": 100000.0,
+    "missed_acute_wholesale_kzt": 45000.0,
+    "triage_yellow_threshold": 0.25,
+    "triage_red_threshold": 0.6,
+    "tier_2_home_farm": {
+      "optimal_threshold": 0.05,
+      "recall_at_opt": 0.9892,
+      "precision_at_opt": 0.9581,
+      "min_retail_cost_kzt_per_100": 18545.5,
+      "min_wholesale_cost_kzt_per_100": 8545.5
+    },
+    "tier_3_pre_symptom": {
+      "optimal_threshold": 0.05,
+      "recall_at_opt": 0.9838,
+      "precision_at_opt": 0.9838,
+      "min_retail_cost_kzt_per_100": 27409.1,
+      "min_wholesale_cost_kzt_per_100": 12409.1
+    }
+  },
+  "shap_mean_abs_homefarm": {
+    "temp_deviation": 0.1895,
+    "pain_swelling": 0.1894,
+    "udder_hardness": 0.1072,
+    "months_since_calving": 0.0085,
+    "previous_mastitis": 0.0043,
+    "early_postpartum_risk": 0.0026,
+    "is_holstein": 0.0007
+  }
+}

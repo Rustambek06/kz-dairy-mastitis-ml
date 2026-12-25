@@ -1,0 +1,53 @@
+region_key,region_label,month,avg_temp_c,max_temp_c,avg_rh_pct,mean_thi,peak_thi,avg_days_thi_ge_68,avg_days_thi_ge_72,avg_excess_thi_load,avg_hours_thi_ge_68,avg_hours_thi_ge_72
+almaty,Almaty Oblast (Southeast KZ),0,10.76,15.52,55.83,51.32,57.7,121.83,83.83,1.94,4.37,2.14
+almaty,Almaty Oblast (Southeast KZ),1,-4.44,-0.71,70.04,29.37,36.4,0.0,0.0,0.0,0.0,0.0
+almaty,Almaty Oblast (Southeast KZ),2,-1.89,2.21,67.51,33.24,40.41,0.0,0.0,0.0,0.0,0.0
+almaty,Almaty Oblast (Southeast KZ),3,4.67,9.75,65.95,43.14,51.18,0.17,0.0,0.0,0.01,0.0
+almaty,Almaty Oblast (Southeast KZ),4,12.51,17.94,57.7,54.78,61.99,4.5,1.67,0.49,1.04,0.33
+almaty,Almaty Oblast (Southeast KZ),5,17.64,22.51,55.69,61.92,67.75,15.17,6.33,1.73,4.19,1.25
+almaty,Almaty Oblast (Southeast KZ),6,22.75,28.13,42.36,67.77,73.07,27.33,19.83,5.27,12.02,5.97
+almaty,Almaty Oblast (Southeast KZ),7,25.73,31.12,38.07,70.87,75.83,30.83,28.0,7.83,17.24,9.92
+almaty,Almaty Oblast (Southeast KZ),8,23.84,29.23,38.99,68.71,73.85,29.17,23.17,6.02,13.59,6.94
+almaty,Almaty Oblast (Southeast KZ),9,17.81,22.99,44.05,61.56,67.29,14.0,4.83,1.75,3.87,1.05
+almaty,Almaty Oblast (Southeast KZ),10,10.25,15.03,55.91,51.69,58.28,0.67,0.0,0.02,0.08,0.0
+almaty,Almaty Oblast (Southeast KZ),11,2.82,7.02,63.71,40.91,47.89,0.0,0.0,0.0,0.0,0.0
+almaty,Almaty Oblast (Southeast KZ),12,-3.28,0.37,70.5,30.9,37.59,0.0,0.0,0.0,0.0,0.0
+karnak,"Karnak Village, Turkistan (Case Study)",0,14.37,19.4,46.59,55.53,61.51,154.0,114.33,2.94,6.8,4.03
+karnak,"Karnak Village, Turkistan (Case Study)",1,-1.38,2.47,70.79,34.12,40.85,0.0,0.0,0.0,0.0,0.0
+karnak,"Karnak Village, Turkistan (Case Study)",2,2.09,6.73,67.9,39.6,47.33,0.0,0.0,0.0,0.0,0.0
+karnak,"Karnak Village, Turkistan (Case Study)",3,7.48,12.6,62.72,47.48,55.11,0.5,0.0,0.01,0.05,0.0
+karnak,"Karnak Village, Turkistan (Case Study)",4,16.51,22.14,47.43,59.8,66.16,12.33,4.67,1.36,3.47,0.96
+karnak,"Karnak Village, Turkistan (Case Study)",5,22.48,27.94,37.65,66.64,71.79,26.33,14.83,4.18,10.47,4.39
+karnak,"Karnak Village, Turkistan (Case Study)",6,28.51,34.08,22.22,72.11,76.57,29.83,28.17,8.58,19.54,12.67
+karnak,"Karnak Village, Turkistan (Case Study)",7,30.22,35.71,23.53,73.98,78.27,31.0,30.5,10.27,21.66,16.51
+karnak,"Karnak Village, Turkistan (Case Study)",8,27.38,32.83,26.49,71.36,75.8,30.5,28.17,7.81,18.52,11.23
+karnak,"Karnak Village, Turkistan (Case Study)",9,21.01,26.59,29.68,64.69,69.9,20.67,8.0,2.74,7.0,2.24
+karnak,"Karnak Village, Turkistan (Case Study)",10,12.75,18.06,43.48,55.17,61.44,2.83,0.0,0.09,0.39,0.0
+karnak,"Karnak Village, Turkistan (Case Study)",11,5.22,9.71,60.79,44.68,51.54,0.0,0.0,0.0,0.0,0.0
+karnak,"Karnak Village, Turkistan (Case Study)",12,-0.48,3.32,67.38,35.99,42.71,0.0,0.0,0.0,0.0,0.0
+kostanay,Kostanay (North KZ),0,5.03,9.72,69.34,42.24,49.01,83.83,48.83,1.17,2.62,1.24
+kostanay,Kostanay (North KZ),1,-12.14,-8.6,82.56,15.01,20.87,0.0,0.0,0.0,0.0,0.0
+kostanay,Kostanay (North KZ),2,-10.61,-6.66,83.04,17.36,24.31,0.0,0.0,0.0,0.0,0.0
+kostanay,Kostanay (North KZ),3,-4.28,0.1,79.41,27.93,36.05,0.0,0.0,0.0,0.0,0.0
+kostanay,Kostanay (North KZ),4,7.94,14.33,60.59,48.04,57.45,2.83,0.33,0.15,0.48,0.06
+kostanay,Kostanay (North KZ),5,15.13,21.22,53.07,58.03,65.44,9.83,5.0,1.49,3.21,1.39
+kostanay,Kostanay (North KZ),6,19.6,25.06,53.91,64.17,70.05,19.83,11.17,3.28,7.52,3.5
+kostanay,Kostanay (North KZ),7,21.53,26.57,60.77,67.2,72.53,26.0,17.83,4.92,11.18,5.77
+kostanay,Kostanay (North KZ),8,19.34,24.62,63.54,64.16,70.18,21.0,12.33,3.5,7.53,3.64
+kostanay,Kostanay (North KZ),9,12.51,17.61,63.4,54.45,61.54,4.33,2.17,0.58,1.21,0.41
+kostanay,Kostanay (North KZ),10,4.93,9.63,68.87,43.26,51.18,0.0,0.0,0.0,0.0,0.0
+kostanay,Kostanay (North KZ),11,-3.51,-0.52,80.15,29.24,34.88,0.0,0.0,0.0,0.0,0.0
+kostanay,Kostanay (North KZ),12,-10.92,-7.6,83.33,16.79,22.38,0.0,0.0,0.0,0.0,0.0
+shymkent,Shymkent / Turkistan (South KZ),0,13.85,19.94,52.46,54.96,62.6,156.17,117.83,2.98,6.03,3.51
+shymkent,Shymkent / Turkistan (South KZ),1,-0.92,4.54,72.9,34.26,43.97,0.0,0.0,0.0,0.0,0.0
+shymkent,Shymkent / Turkistan (South KZ),2,2.66,8.41,70.58,39.67,49.35,0.0,0.0,0.0,0.0,0.0
+shymkent,Shymkent / Turkistan (South KZ),3,8.01,13.83,67.34,47.78,56.65,1.0,0.0,0.03,0.12,0.0
+shymkent,Shymkent / Turkistan (South KZ),4,15.17,21.46,57.93,58.21,66.03,11.5,4.0,1.31,2.99,0.74
+shymkent,Shymkent / Turkistan (South KZ),5,20.7,26.63,49.89,65.3,71.48,25.0,14.83,3.99,8.66,3.72
+shymkent,Shymkent / Turkistan (South KZ),6,26.4,32.8,31.81,70.89,76.44,29.67,28.83,8.44,16.66,11.0
+shymkent,Shymkent / Turkistan (South KZ),7,28.78,35.14,27.94,73.0,78.25,31.0,30.83,10.25,19.87,13.9
+shymkent,Shymkent / Turkistan (South KZ),8,26.17,32.71,30.2,70.4,76.02,30.33,28.33,8.05,15.89,9.85
+shymkent,Shymkent / Turkistan (South KZ),9,20.39,27.28,34.5,64.1,70.77,23.0,11.0,3.3,7.08,2.55
+shymkent,Shymkent / Turkistan (South KZ),10,12.59,19.08,50.51,54.73,62.72,4.17,0.0,0.19,0.63,0.0
+shymkent,Shymkent / Turkistan (South KZ),11,5.85,11.9,63.28,45.17,54.46,0.5,0.0,0.02,0.04,0.0
+shymkent,Shymkent / Turkistan (South KZ),12,-0.14,5.0,73.58,35.28,44.51,0.0,0.0,0.0,0.0,0.0
