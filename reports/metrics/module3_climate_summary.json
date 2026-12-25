@@ -1,0 +1,67 @@
+{
+  "period": "2020-01-01 to 2025-12-31",
+  "reference_holstein_yield_kg_per_day": 35.0,
+  "milk_price_kzt_per_kg": 280.0,
+  "regions": {
+    "shymkent": {
+      "region_label": "Shymkent / Turkistan (South KZ)",
+      "annual_days_peak_thi_ge_68": 156.17,
+      "annual_days_peak_thi_ge_72": 117.83,
+      "annual_days_mean_thi_ge_68": 92.67,
+      "annual_days_mean_thi_ge_72": 42.0,
+      "summer_mean_thi": 71.44,
+      "summer_peak_thi": 76.91,
+      "summer_max_temp_c": 33.56,
+      "summer_hours_per_day_thi_ge_68": 17.48,
+      "summer_hours_per_day_thi_ge_72": 11.59,
+      "uncooled_annual_milk_loss_kg_range": [
+        136.6,
+        213.2
+      ],
+      "uncooled_annual_loss_kzt_mid": 48974.0,
+      "cooled_annual_milk_loss_kg": 54.7,
+      "cooled_annual_loss_kzt": 15304.0,
+      "cooling_annual_savings_kzt": 33670.0
+    },
+    "almaty": {
+      "region_label": "Almaty Oblast (Southeast KZ)",
+      "annual_days_peak_thi_ge_68": 121.83,
+      "annual_days_peak_thi_ge_72": 83.83,
+      "annual_days_mean_thi_ge_68": 66.83,
+      "annual_days_mean_thi_ge_72": 18.67,
+      "summer_mean_thi": 69.13,
+      "summer_peak_thi": 74.26,
+      "summer_max_temp_c": 29.51,
+      "summer_hours_per_day_thi_ge_68": 14.31,
+      "summer_hours_per_day_thi_ge_72": 7.63,
+      "uncooled_annual_milk_loss_kg_range": [
+        106.6,
+        166.3
+      ],
+      "uncooled_annual_loss_kzt_mid": 38207.0,
+      "cooled_annual_milk_loss_kg": 42.6,
+      "cooled_annual_loss_kzt": 11940.0,
+      "cooling_annual_savings_kzt": 26267.0
+    },
+    "kostanay": {
+      "region_label": "Kostanay (North KZ)",
+      "annual_days_peak_thi_ge_68": 83.83,
+      "annual_days_peak_thi_ge_72": 48.83,
+      "annual_days_mean_thi_ge_68": 32.17,
+      "annual_days_mean_thi_ge_72": 8.83,
+      "summer_mean_thi": 65.19,
+      "summer_peak_thi": 70.93,
+      "summer_max_temp_c": 25.42,
+      "summer_hours_per_day_thi_ge_68": 8.76,
+      "summer_hours_per_day_thi_ge_72": 4.31,
+      "uncooled_annual_milk_loss_kg_range": [
+        73.4,
+        114.4
+      ],
+      "uncooled_annual_loss_kzt_mid": 26290.0,
+      "cooled_annual_milk_loss_kg": 29.3,
+      "cooled_annual_loss_kzt": 8216.0,
+      "cooling_annual_savings_kzt": 18074.0
+    }
+  }
+}
